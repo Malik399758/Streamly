@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Streamly - Discover and watch amazing videos."
+    >
+
+    <title>Streamly — Watch & Discover</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+</head>
+
+<body>
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header class="header">
+
+    <div class="header-left">
+
+        <button class="icon-btn menu-btn" id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <a href="#" class="logo">
+            <span class="logo-icon">
+                <i class="fa-solid fa-play"></i>
+            </span>
+
+            <span class="logo-text">Streamly</span>
+        </a>
+
+    </div>
+
+
+    <!-- SEARCH -->
+
+    <div class="search-container">
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search videos..."
+            >
+
+            <button id="searchBtn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+        </div>
+
+        <button class="mic-btn" title="Voice Search">
+            <i class="fa-solid fa-microphone"></i>
+        </button>
+
+    </div>
+
+
+    <!-- HEADER RIGHT -->
+
+    <div class="header-right">
+
+        <button class="icon-btn mobile-search" id="mobileSearchBtn">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <button class="icon-btn theme-btn" id="themeBtn">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+
+        <button class="icon-btn notification-btn">
+            <i class="fa-regular fa-bell"></i>
+            <span class="notification-count">3</span>
+        </button>
+
+        <button class="create-btn">
+            <i class="fa-solid fa-plus"></i>
+            <span>Create</span>
+        </button>
+
+        <button class="profile-btn" id="profileBtn">
+            YM
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- =====================================================
+     MOBILE SEARCH
+===================================================== -->
+
+<div class="mobile-search-container" id="mobileSearchContainer">
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="mobileSearchInput"
+            placeholder="Search videos..."
+        >
+
+        <button id="mobileSearchSubmit">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     SIDEBAR
+===================================================== -->
+
+<aside class="sidebar" id="sidebar">
+
+    <nav>
+
+        <a href="#" class="nav-item active">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+
+        <a href="#" class="nav-item">
+            <i class="fa-solid fa-compass"></i>
+            <span>Explore</span>
+        </a>
+
+        <a href="#" class="nav-item">
+            <i class="fa-solid fa-play"></i>
+            <span>Subscriptions</span>
+        </a>
+
+        <div class="sidebar-divider"></div>
+
+        <a href="#" class="nav-item">
+            <i class="fa-solid fa-clock-rotate-left"></i>
+            <span>History</span>
+        </a>
+
+        <a href="#" class="nav-item">
+            <i class="fa-solid fa-list"></i>
+            <span>Playlists</span>
+        </a>
+
+        <a href="#" class="nav-item">
+            <i class="fa-solid fa-clock"></i>
+            <span>Watch Later</span>
+        </a>
+
+        <a href="#" class="nav-item">
+            <i class="fa-regular fa-thumbs-up"></i>
+            <span>Liked Videos</span>
+        </a>
+
+        <div class="sidebar-divider"></div>
+
+        <h3>Explore</h3>
+
+        <a href="#" class="nav-item">
+            <i class="fa-solid fa-fire"></i>
+            <span>Trending</span>
+        </a>
+
+        <a href="#" class="nav-item">
+            <i class="fa-solid fa-music"></i>
+            <span>Music</span>
+        </a>
+
+        <a href="#" class="nav-item">
+            <i class="fa-solid fa-gamepad"></i>
+            <span>Gaming</span>
+        </a>
+
+        <a href="#" class="nav-item">
+            <i class="fa-solid fa-newspaper"></i>
+            <span>News</span>
+        </a>
+
+        <a href="#" class="nav-item">
+            <i class="fa-solid fa-trophy"></i>
+            <span>Sports</span>
+        </a>
+
+        <div class="sidebar-divider"></div>
+
+        <a href="#" class="nav-item">
+            <i class="fa-solid fa-gear"></i>
+            <span>Settings</span>
+        </a>
+
+        <a href="#" class="nav-item">
+            <i class="fa-solid fa-flag"></i>
+            <span>Report</span>
+        </a>
+
+    </nav>
+
+    <div class="sidebar-footer">
+        <p>© 2026 Streamly</p>
+        <span>Watch. Discover. Enjoy.</span>
+    </div>
+
+</aside>
+
+
+<!-- =====================================================
+     MAIN CONTENT
+===================================================== -->
+
+<main class="main-content" id="mainContent">
+
+
+    <!-- CATEGORY BAR -->
+
+    <section class="categories">
+
+        <button class="category active" data-category="All">
+            All
+        </button>
+
+        <button class="category" data-category="Music">
+            Music
+        </button>
+
+        <button class="category" data-category="Programming">
+            Programming
+        </button>
+
+        <button class="category" data-category="Gaming">
+            Gaming
+        </button>
+
+        <button class="category" data-category="Technology">
+            Technology
+        </button>
+
+        <button class="category" data-category="Education">
+            Education
+        </button>
+
+        <button class="category" data-category="News">
+            News
+        </button>
+
+        <button class="category" data-category="Sports">
+            Sports
+        </button>
+
+        <button class="category" data-category="Travel">
+            Travel
+        </button>
+
+    </section>
+
+
+    <!-- =================================================
+         HERO
+    ================================================== -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                <i class="fa-solid fa-bolt"></i>
+                Featured
+            </span>
+
+            <h1>
+                Discover something
+                <span>amazing.</span>
+            </h1>
+
+            <p>
+                Watch the latest videos, explore new creators,
+                and discover content you'll love.
+            </p>
+
+            <button class="hero-btn" id="exploreBtn">
+                Explore Videos
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+        </div>
+
+        <div class="hero-decoration">
+            <div class="floating-card card-one">
+                <i class="fa-solid fa-play"></i>
+            </div>
+
+            <div class="floating-card card-two">
+                <i class="fa-solid fa-heart"></i>
+            </div>
+
+            <div class="floating-card card-three">
+                <i class="fa-solid fa-star"></i>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         CONTENT HEADER
+    ================================================== -->
+
+    <div class="content-header">
+
+        <div>
+            <h2 id="sectionTitle">
+                Recommended for you
+            </h2>
+
+            <p>
+                Videos selected for your interests
+            </p>
+        </div>
+
+        <button class="sort-btn">
+            <i class="fa-solid fa-arrow-down-wide-short"></i>
+            Latest
+        </button>
+
+    </div>
+
+
+    <!-- =================================================
+         VIDEO GRID
+    ================================================= -->
+
+    <section class="video-grid" id="videoGrid">
+
+
+        <!-- VIDEO 1 -->
+
+        <article
+            class="video-card"
+            data-category="Programming"
+            data-title="Build Modern Websites With HTML CSS JavaScript"
+        >
+
+            <div
+                class="thumbnail thumbnail-1"
+                data-video="https://www.youtube.com/embed/HD13eq_Pmp8"
+            >
+
+                <div class="thumbnail-content">
+                    <i class="fa-solid fa-code"></i>
+                    <strong>WEB DEVELOPMENT</strong>
+                </div>
+
+                <span class="duration">12:45</span>
+
+                <button class="play-overlay">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+            </div>
+
+            <div class="video-info">
+
+                <div class="channel-avatar">
+                    Y
+                </div>
+
+                <div class="video-details">
+
+                    <h3>
+                        Build Modern Websites With HTML CSS JavaScript
+                    </h3>
+
+                    <p class="channel-name">
+                        Yaseen Code
+                        <i class="fa-solid fa-circle-check"></i>
+                    </p>
+
+                    <p class="video-meta">
+                        125K views • 2 days ago
+                    </p>
+
+                </div>
+
+                <button class="more-btn">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+
+            </div>
+
+            <div class="video-actions">
+
+                <button class="like-btn">
+                    <i class="fa-regular fa-thumbs-up"></i>
+                    <span>2.4K</span>
+                </button>
+
+                <button class="subscribe-btn">
+                    Subscribe
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- VIDEO 2 -->
+
+        <article
+            class="video-card"
+            data-category="Technology"
+            data-title="The Future of Artificial Intelligence"
+        >
+
+            <div
+                class="thumbnail thumbnail-2"
+                data-video="https://www.youtube.com/embed/aircAruvnKk"
+            >
+
+                <div class="thumbnail-content">
+                    <i class="fa-solid fa-brain"></i>
+                    <strong>AI & FUTURE</strong>
+                </div>
+
+                <span class="duration">18:32</span>
+
+                <button class="play-overlay">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+            </div>
+
+            <div class="video-info">
+
+                <div class="channel-avatar avatar-purple">
+                    T
+                </div>
+
+                <div class="video-details">
+
+                    <h3>
+                        The Future of Artificial Intelligence
+                    </h3>
+
+                    <p class="channel-name">
+                        Tech World
+                        <i class="fa-solid fa-circle-check"></i>
+                    </p>
+
+                    <p class="video-meta">
+                        845K views • 5 days ago
+                    </p>
+
+                </div>
+
+                <button class="more-btn">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+
+            </div>
+
+            <div class="video-actions">
+
+                <button class="like-btn">
+                    <i class="fa-regular fa-thumbs-up"></i>
+                    <span>18K</span>
+                </button>
+
+                <button class="subscribe-btn">
+                    Subscribe
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- VIDEO 3 -->
+
+        <article
+            class="video-card"
+            data-category="Gaming"
+            data-title="Top 10 Games You Must Play"
+        >
+
+            <div
+                class="thumbnail thumbnail-3"
+                data-video="https://www.youtube.com/embed/mUuVQ1H0E4c"
+            >
+
+                <div class="thumbnail-content">
+                    <i class="fa-solid fa-gamepad"></i>
+                    <strong>GAMING</strong>
+                </div>
+
+                <span class="duration">24:18</span>
+
+                <button class="play-overlay">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+            </div>
+
+            <div class="video-info">
+
+                <div class="channel-avatar avatar-green">
+                    G
+                </div>
+
+                <div class="video-details">
+
+                    <h3>
+                        Top 10 Games You Must Play in 2026
+                    </h3>
+
+                    <p class="channel-name">
+                        Game Zone
+                        <i class="fa-solid fa-circle-check"></i>
+                    </p>
+
+                    <p class="video-meta">
+                        2.1M views • 1 week ago
+                    </p>
+
+                </div>
+
+                <button class="more-btn">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+
+            </div>
+
+            <div class="video-actions">
+
+                <button class="like-btn">
+                    <i class="fa-regular fa-thumbs-up"></i>
+                    <span>45K</span>
+                </button>
+
+                <button class="subscribe-btn">
+                    Subscribe
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- VIDEO 4 -->
+
+        <article
+            class="video-card"
+            data-category="Music"
+            data-title="Relaxing Music For Focus"
+        >
+
+            <div
+                class="thumbnail thumbnail-4"
+                data-video="https://www.youtube.com/embed/1ZYbU82GVz4"
+            >
+
+                <div class="thumbnail-content">
+                    <i class="fa-solid fa-music"></i>
+                    <strong>RELAX & FOCUS</strong>
+                </div>
+
+                <span class="duration">1:02:25</span>
+
+                <button class="play-overlay">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+            </div>
+
+            <div class="video-info">
+
+                <div class="channel-avatar avatar-orange">
+                    M
+                </div>
+
+                <div class="video-details">
+
+                    <h3>
+                        Relaxing Music For Focus & Productivity
+                    </h3>
+
+                    <p class="channel-name">
+                        Music Space
+                        <i class="fa-solid fa-circle-check"></i>
+                    </p>
+
+                    <p class="video-meta">
+                        5.4M views • 3 weeks ago
+                    </p>
+
+                </div>
+
+                <button class="more-btn">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+
+            </div>
+
+            <div class="video-actions">
+
+                <button class="like-btn">
+                    <i class="fa-regular fa-thumbs-up"></i>
+                    <span>82K</span>
+                </button>
+
+                <button class="subscribe-btn">
+                    Subscribe
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- VIDEO 5 -->
+
+        <article
+            class="video-card"
+            data-category="Education"
+            data-title="Learn Python From Zero"
+        >
+
+            <div
+                class="thumbnail thumbnail-5"
+                data-video="https://www.youtube.com/embed/rfscVS0vtbw"
+            >
+
+                <div class="thumbnail-content">
+                    <i class="fa-brands fa-python"></i>
+                    <strong>PYTHON</strong>
+                </div>
+
+                <span class="duration">32:15</span>
+
+                <button class="play-overlay">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+            </div>
+
+            <div class="video-info">
+
+                <div class="channel-avatar avatar-blue">
+                    P
+                </div>
+
+                <div class="video-details">
+
+                    <h3>
+                        Learn Python From Zero — Complete Beginner Guide
+                    </h3>
+
+                    <p class="channel-name">
+                        Python Academy
+                        <i class="fa-solid fa-circle-check"></i>
+                    </p>
+
+                    <p class="video-meta">
+                        987K views • 4 days ago
+                    </p>
+
+                </div>
+
+                <button class="more-btn">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+
+            </div>
+
+            <div class="video-actions">
+
+                <button class="like-btn">
+                    <i class="fa-regular fa-thumbs-up"></i>
+                    <span>31K</span>
+                </button>
+
+                <button class="subscribe-btn">
+                    Subscribe
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- VIDEO 6 -->
+
+        <article
+            class="video-card"
+            data-category="Travel"
+            data-title="Beautiful Places Around The World"
+        >
+
+            <div
+                class="thumbnail thumbnail-6"
+                data-video="https://www.youtube.com/embed/Scxs7L0vhZ4"
+            >
+
+                <div class="thumbnail-content">
+                    <i class="fa-solid fa-earth-americas"></i>
+                    <strong>TRAVEL</strong>
+                </div>
+
+                <span class="duration">15:42</span>
+
+                <button class="play-overlay">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+            </div>
+
+            <div class="video-info">
+
+                <div class="channel-avatar avatar-pink">
+                    W
+                </div>
+
+                <div class="video-details">
+
+                    <h3>
+                        10 Most Beautiful Places Around The World
+                    </h3>
+
+                    <p class="channel-name">
+                        World Explorer
+                        <i class="fa-solid fa-circle-check"></i>
+                    </p>
+
+                    <p class="video-meta">
+                        3.7M views • 1 month ago
+                    </p>
+
+                </div>
+
+                <button class="more-btn">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+
+            </div>
+
+            <div class="video-actions">
+
+                <button class="like-btn">
+                    <i class="fa-regular fa-thumbs-up"></i>
+                    <span>76K</span>
+                </button>
+
+                <button class="subscribe-btn">
+                    Subscribe
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- VIDEO 7 -->
+
+        <article
+            class="video-card"
+            data-category="Sports"
+            data-title="Best Football Moments"
+        >
+
+            <div
+                class="thumbnail thumbnail-7"
+                data-video="https://www.youtube.com/embed/6vTq1J9uGqA"
+            >
+
+                <div class="thumbnail-content">
+                    <i class="fa-solid fa-futbol"></i>
+                    <strong>SPORTS</strong>
+                </div>
+
+                <span class="duration">11:20</span>
+
+                <button class="play-overlay">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+            </div>
+
+            <div class="video-info">
+
+                <div class="channel-avatar avatar-red">
+                    S
+                </div>
+
+                <div class="video-details">
+
+                    <h3>
+                        Best Football Moments You Have Ever Seen
+                    </h3>
+
+                    <p class="channel-name">
+                        Sports Central
+                        <i class="fa-solid fa-circle-check"></i>
+                    </p>
+
+                    <p class="video-meta">
+                        4.2M views • 2 weeks ago
+                    </p>
+
+                </div>
+
+                <button class="more-btn">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+
+            </div>
+
+            <div class="video-actions">
+
+                <button class="like-btn">
+                    <i class="fa-regular fa-thumbs-up"></i>
+                    <span>91K</span>
+                </button>
+
+                <button class="subscribe-btn">
+                    Subscribe
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- VIDEO 8 -->
+
+        <article
+            class="video-card"
+            data-category="News"
+            data-title="Technology News Today"
+        >
+
+            <div
+                class="thumbnail thumbnail-8"
+                data-video="https://www.youtube.com/embed/9bZkp7q19f0"
+            >
+
+                <div class="thumbnail-content">
+                    <i class="fa-solid fa-newspaper"></i>
+                    <strong>NEWS</strong>
+                </div>
+
+                <span class="duration">09:45</span>
+
+                <button class="play-overlay">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+            </div>
+
+            <div class="video-info">
+
+                <div class="channel-avatar avatar-dark">
+                    N
+                </div>
+
+                <div class="video-details">
+
+                    <h3>
+                        Technology News You Need To Know Today
+                    </h3>
+
+                    <p class="channel-name">
+                        Daily News
+                        <i class="fa-solid fa-circle-check"></i>
+                    </p>
+
+                    <p class="video-meta">
+                        650K views • 6 hours ago
+                    </p>
+
+                </div>
+
+                <button class="more-btn">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+
+            </div>
+
+            <div class="video-actions">
+
+                <button class="like-btn">
+                    <i class="fa-regular fa-thumbs-up"></i>
+                    <span>12K</span>
+                </button>
+
+                <button class="subscribe-btn">
+                    Subscribe
+                </button>
+
+            </div>
+
+        </article>
+
+    </section>
+
+
+    <!-- NO RESULTS -->
+
+    <div class="no-results" id="noResults">
+
+        <i class="fa-solid fa-video-slash"></i>
+
+        <h2>No videos found</h2>
+
+        <p>
+            Try searching for something else.
+        </p>
+
+    </div>
+
+
+    <!-- LOAD MORE -->
+
+    <div class="load-more-container">
+
+        <button class="load-more-btn" id="loadMoreBtn">
+            Load More
+            <i class="fa-solid fa-chevron-down"></i>
+        </button>
+
+    </div>
+
+</main>
+
+
+<!-- =====================================================
+     VIDEO MODAL
+===================================================== -->
+
+<div class="modal video-modal" id="videoModal">
+
+    <div class="video-modal-content">
+
+        <button class="close-modal" id="closeVideoModal">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="video-player">
+
+            <iframe
+                id="videoFrame"
+                src=""
+                title="Video Player"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+            ></iframe>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     LOGIN MODAL
+===================================================== -->
+
+<div class="modal" id="loginModal">
+
+    <div class="login-modal">
+
+        <button class="close-modal" id="closeLoginModal">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="login-logo">
+            <span class="logo-icon">
+                <i class="fa-solid fa-play"></i>
+            </span>
+        </div>
+
+        <h2>Welcome back</h2>
+
+        <p>
+            Sign in to continue watching your favorite videos.
+        </p>
+
+        <form id="loginForm">
+
+            <div class="input-group">
+
+                <label>Email</label>
+
+                <div class="input-wrapper">
+
+                    <i class="fa-regular fa-envelope"></i>
+
+                    <input
+                        type="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Password</label>
+
+                <div class="input-wrapper">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input
+                        type="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+
+                </div>
+
+            </div>
+
+            <button class="login-btn" type="submit">
+                Sign In
+            </button>
+
+        </form>
+
+        <div class="login-divider">
+            <span>OR</span>
+        </div>
+
+        <button class="google-btn">
+            <i class="fa-brands fa-google"></i>
+            Continue with Google
+        </button>
+
+        <p class="signup-text">
+            Don't have an account?
+            <a href="#">Create account</a>
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     TOAST
+===================================================== -->
+
+<div class="toast" id="toast">
+
+    <i class="fa-solid fa-circle-check"></i>
+
+    <span id="toastMessage">
+        Success
+    </span>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
